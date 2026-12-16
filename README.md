@@ -1,6 +1,6 @@
 # AegisMesh — Zero-Trust Distributed AI Agent Architecture
 
-A GitHub-ready Next.js (App Router) + TypeScript repository configured for one-click deployment on **Vercel** with Bring-Your-Own-Key (BYOK) **Groq API** integration (`llama-3.3-70b-versatile`).
+A GitHub-ready Next.js (App Router) + TypeScript repository configured for one-click deployment on **Vercel** with Bring-Your-Own-Key (BYOK) **Groq API** integration (`openai/gpt-oss-120b`).
 
 ## Architecture Highlights
 - **Ed25519 Cryptographic Agent Identity (`did:agent:...`)**: Short-lived, payload-bound signed tokens preventing replay and spoofing.
