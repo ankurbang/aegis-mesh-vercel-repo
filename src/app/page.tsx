@@ -124,7 +124,7 @@ export default function AegisMeshDashboard() {
             Autonomous Attack & Quarantine Simulation
           </h2>
           <p className="text-sm text-slate-400">
-            Executes real Groq LLM agents (<code className="text-slate-300">llama-3.3-70b-versatile</code>): an
+            Executes real Groq LLM agents (<code className="text-slate-300">openai/gpt-oss-120b</code>): an
             authorized Orchestrator and a prompt-injected Worker attempting privilege escalation, PII exfiltration, and
             audit tampering until automatically quarantined.
           </p>
